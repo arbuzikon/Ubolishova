@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>У Большого — Практические и конспекты</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #18110e;
+      color: #f3ece4;
+      background-image:
+        radial-gradient(circle at 50% 25%, rgba(18, 12, 10, 0.35) 0%, rgba(12, 8, 7, 0.68) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='216' viewBox='0 0 360 216'%3E%3Cdefs%3E%3Cfilter id='grit' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' seed='14' result='noise'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.08  0 0 0 0 0.05  0 0 0 0 0.04  0 0 0 0.34 0'/%3E%3C/filter%3E%3Cfilter id='roughMortar'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.18' numOctaves='2' seed='7' result='turb'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='turb' scale='2.2' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='360' height='216' fill='%238c8178'/%3E%3Crect width='360' height='216' fill='%236c625a' opacity='0.35'/%3E%3Cg filter='url(%23roughMortar)' stroke='%23473b34' stroke-width='0.9'%3E%3Crect x='2' y='2' width='112' height='31' rx='2' fill='%236e2f20'/%3E%3Crect x='119' y='2' width='56' height='31' rx='2' fill='%234b2219'/%3E%3Crect x='180' y='2' width='114' height='31' rx='2' fill='%237e3725'/%3E%3Crect x='299' y='2' width='58' height='31' rx='2' fill='%235c2a1e'/%3E%3Crect x='-28' y='38' width='84' height='31' rx='2' fill='%23773322'/%3E%3Crect x='61' y='38' width='113' height='31' rx='2' fill='%23462018'/%3E%3Crect x='179' y='38' width='57' height='31' rx='2' fill='%23853c29'/%3E%3Crect x='241' y='38' width='115' height='31' rx='2' fill='%2359271c'/%3E%3Crect x='3' y='74' width='57' height='31' rx='2' fill='%23421e17'/%3E%3Crect x='65' y='74' width='113' height='31' rx='2' fill='%237a3524'/%3E%3Crect x='183' y='74' width='58' height='31' rx='2' fill='%23662d20'/%3E%3Crect x='246' y='74' width='111' height='31' rx='2' fill='%2353251b'/%3E%3Crect x='-22' y='110' width='112' height='31' rx='2' fill='%235b291e'/%3E%3Crect x='95' y='110' width='57' height='31' rx='2' fill='%237d3927'/%3E%3Crect x='157' y='110' width='114' height='31' rx='2' fill='%23472119'/%3E%3Crect x='276' y='110' width='58' height='31' rx='2' fill='%236e3021'/%3E%3Crect x='339' y='110' width='40' height='31' rx='2' fill='%235b291e'/%3E%3Crect x='2' y='146' width='114' height='31' rx='2' fill='%23813926'/%3E%3Crect x='121' y='146' width='56' height='31' rx='2' fill='%2357271c'/%3E%3Crect x='182' y='146' width='113' height='31' rx='2' fill='%234b221a'/%3E%3Crect x='300' y='146' width='57' height='31' rx='2' fill='%23743222'/%3E%3Crect x='-26' y='182' width='84' height='31' rx='2' fill='%234c231a'/%3E%3Crect x='63' y='182' width='57' height='31' rx='2' fill='%236b2f21'/%3E%3Crect x='125' y='182' width='114' height='31' rx='2' fill='%237f3826'/%3E%3Crect x='244' y='182' width='57' height='31' rx='2' fill='%23431f18'/%3E%3Crect x='306' y='182' width='84' height='31' rx='2' fill='%23682d20'/%3E%3C/g%3E%3Cg opacity='0.65'%3E%3Cpath d='M42 12 L55 24 L49 30' stroke='%2323110d' stroke-width='1.4' fill='none'/%3E%3Cpath d='M218 46 L207 62' stroke='%2323110d' stroke-width='1.3' fill='none'/%3E%3Cpath d='M132 152 L145 168 L140 175' stroke='%231f0f0b' stroke-width='1.5' fill='none'/%3E%3Cpath d='M285 82 L296 98' stroke='%2323110d' stroke-width='1.2' fill='none'/%3E%3Ccircle cx='88' cy='18' r='5' fill='%232c140f' opacity='0.55'/%3E%3Ccircle cx='252' cy='124' r='6' fill='%232a130e' opacity='0.5'/%3E%3Ccircle cx='168' cy='196' r='5' fill='%239b8e83' opacity='0.55'/%3E%3C/g%3E%3Crect width='360' height='216' filter='url(%23grit)'/%3E%3C/svg%3E");
+      background-size: cover, 360px 216px;
+      background-repeat: no-repeat, repeat;
+    }
+
+    .font-display {
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+    }
+
+    .grunge-card {
+      background: linear-gradient(165deg, rgba(35, 28, 25, 0.95) 0%, rgba(20, 16, 14, 0.97) 100%);
+      border: 1px solid rgba(214, 184, 156, 0.16);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 235, 210, 0.06),
+        0 18px 40px rgba(0, 0, 0, 0.65);
+      position: relative;
+    }
+
+    .grunge-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: inherit;
+      background-image:
+        linear-gradient(125deg, transparent 74%, rgba(255, 255, 255, 0.03) 75%, transparent 76%),
+        radial-gradient(circle at 88% 14%, rgba(245, 158, 11, 0.06), transparent 28%);
+    }
+
+    .tape-badge {
+      background: rgba(232, 214, 168, 0.14);
+      border: 1px dashed rgba(232, 214, 168, 0.35);
+      color: #f3e4bc;
+    }
+
+    .scuff-input {
+      background-color: rgba(15, 12, 11, 0.9);
+      border: 1px solid rgba(214, 184, 156, 0.22);
+      color: #faf5ef;
+      font-size: 16px;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    @media (min-width: 640px) {
+      .scuff-input {
+        font-size: 14px;
+      }
+    }
+
+    input[type="date"].scuff-input {
+      color-scheme: dark;
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .scuff-input:focus {
+      outline: none;
+      border-color: #f59e0b;
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+    }
+
+    .choice-tile {
+      background: rgba(15, 12, 11, 0.85);
+      border: 1px solid rgba(214, 184, 156, 0.18);
+      transition: all 0.18s ease;
+    }
+
+    .choice-tile:hover {
+      border-color: rgba(245, 158, 11, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .choice-tile.active-amber {
+      background: linear-gradient(145deg, rgba(245, 158, 11, 0.22), rgba(20, 16, 14, 0.95));
+      border: 2px solid #f59e0b;
+      box-shadow: 0 0 20px rgba(245, 158, 11, 0.15);
+    }
+
+    .choice-tile.active-emerald {
+      background: linear-gradient(145deg, rgba(16, 185, 129, 0.22), rgba(20, 16, 14, 0.95));
+      border: 2px solid #10b981;
+      box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+    }
+
+    @keyframes lampSwing {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+    }
+
+    @keyframes filamentFlicker {
+      0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+      20%, 24%, 55% { opacity: 0.72; }
+    }
+
+    .lamp-pendulum {
+      transform-origin: top center;
+      animation: lampSwing 5.5s ease-in-out infinite;
+    }
+
+    .lamp-glow-active {
+      animation: filamentFlicker 7s infinite;
+    }
+
+    .top-lamp-light {
+      background: radial-gradient(
+        ellipse 460px 220px at 50% 0px,
+        rgba(245, 158, 11, 0.2) 0%,
+        rgba(217, 119, 6, 0.07) 48%,
+        transparent 78%
+      );
+      transition: opacity 0.35s ease;
+    }
+
+    button, a, label {
+      -webkit-tap-highlight-color: transparent;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-stone-950 min-h-screen flex flex-col relative overflow-x-hidden">
+
+  <div id="roomSpotlight" class="top-lamp-light pointer-events-none absolute inset-x-0 top-0 h-64 z-10"></div>
+
+  <header class="sticky top-0 sm:relative z-40 bg-[#14100e]/95 backdrop-blur-md border-b border-amber-200/15">
+    <div class="hidden sm:flex flex-col items-center absolute top-0 left-1/2 -translate-x-1/2 z-50 pointer-events-none">
+      <button type="button" onclick="toggleOldLamp()" title="Нажми, чтобы включить/выключить лампу"
+        class="lamp-pendulum pointer-events-auto group flex flex-col items-center focus:outline-none cursor-pointer">
+        <div class="w-[2.5px] h-7 bg-gradient-to-b from-stone-950 via-stone-700 to-stone-800"></div>
+        <div class="w-5 h-3.5 rounded-t-sm bg-gradient-to-b from-stone-700 to-stone-900 border border-stone-600/60"></div>
+        <div id="lampBulbGlass" class="lamp-glow-active relative -mt-0.5 w-7 h-9 rounded-b-full rounded-t-lg border border-amber-200/60 bg-gradient-to-b from-amber-200/80 via-amber-400/90 to-amber-500/95 shadow-[0_0_24px_rgba(245,158,11,0.9)] flex items-center justify-center transition-all duration-300">
+          <svg id="lampFilament" class="w-3.5 h-4 text-white drop-shadow-[0_0_5px_#fff]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 4v7l1.5-2 1.5 2 1.5-2 1.5 2V4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </button>
+    </div>
+
+    <div class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-2.5 pb-2.5 sm:py-0 sm:h-16 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+      <div class="flex items-center justify-between gap-2 min-w-0">
+        <button type="button" onclick="navigateTo('home')" class="flex items-center gap-2.5 sm:gap-3 text-left group min-w-0">
+          <div class="relative w-9 h-9 sm:w-11 sm:h-11 flex-shrink-0 transition-transform duration-200 group-hover:scale-105">
+            <svg viewBox="0 0 48 48" class="w-full h-full drop-shadow-[0_3px_8px_rgba(0,0,0,0.75)]">
+              <polygon points="8,2 40,2 46,8 46,40 40,46 8,46 2,40 2,8" fill="#1e1815" stroke="#f59e0b" stroke-width="2"/>
+              <polygon points="10,5 38,5 43,10 43,38 38,43 10,43 5,38 5,10" fill="none" stroke="rgba(245,158,11,0.28)" stroke-width="1" stroke-dasharray="3 2"/>
+              <circle cx="9" cy="9" r="1.4" fill="#d97706"/>
+              <circle cx="39" cy="9" r="1.4" fill="#d97706"/>
+              <circle cx="9" cy="39" r="1.4" fill="#d97706"/>
+              <circle cx="39" cy="39" r="1.4" fill="#d97706"/>
+              <text x="23" y="33" text-anchor="middle" fill="#fbbf24" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="25">Б</text>
+              <circle cx="35" cy="15" r="3" fill="#fef08a"/>
+              <path d="M35 10v2M31 15h-2M39 15h2M32.5 12.5l-1.5-1.5" stroke="#fde047" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="font-display font-bold text-base sm:text-xl text-stone-100 leading-none tracking-tight truncate">
+              У <span class="text-amber-400">Большого</span>
+            </div>
+            <div class="text-[9px] sm:text-[10px] uppercase tracking-widest text-stone-400 mt-0.5 sm:mt-1 font-semibold truncate">
+              конспекты • практические
+            </div>
+          </div>
+        </button>
+
+        <button type="button" onclick="toggleOldLamp()" id="mobileLampBtn" title="Включить/выключить свет"
+          class="sm:hidden inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/35 text-amber-300 text-xs font-semibold active:scale-95 transition flex-shrink-0">
+          <span id="mobileLampDot" class="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#f59e0b]"></span>
+          <span>Свет</span>
+        </button>
+      </div>
+
+      <nav class="grid grid-cols-4 sm:flex items-center gap-1 sm:gap-2 text-[11px] sm:text-sm font-semibold">
+        <button type="button" id="nav-home" onclick="navigateTo('home')"
+          class="px-1.5 sm:px-3 py-2 rounded-lg bg-amber-500 text-stone-950 transition text-center truncate">
+          Главная
+        </button>
+        <button type="button" id="nav-services" onclick="navigateTo('services')"
+          class="px-1.5 sm:px-3 py-2 rounded-lg text-stone-300 hover:bg-white/10 hover:text-white transition text-center truncate">
+          Услуги
+        </button>
+        <button type="button" id="nav-calculator" onclick="navigateTo('calculator')"
+          class="px-1.5 sm:px-3 py-2 rounded-lg text-stone-300 hover:bg-white/10 hover:text-white transition text-center truncate">
+          Расчёт
+        </button>
+        <button type="button" id="nav-order" onclick="navigateTo('order')"
+          class="px-1.5 sm:px-3 py-2 rounded-lg text-stone-300 hover:bg-white/10 hover:text-white transition text-center truncate">
+          Заказ
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 relative z-20 pt-2 sm:pt-4">
+
+    <section id="page-home" class="page-view py-7 sm:py-16 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto grid lg:grid-cols-12 gap-7 sm:gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6 min-w-0">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md tape-badge text-[11px] sm:text-xs font-semibold tracking-wide max-w-full">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse flex-shrink-0"></span>
+            <span class="truncate">У БОЛЬШОГО • ЗАЯВКИ СРАЗУ В TELEGRAM</span>
+          </div>
+          <h1 class="font-display text-[26px] leading-[1.18] sm:text-5xl sm:leading-tight font-bold text-stone-100 tracking-tight break-words">
+            Практические и конспекты <span class="text-amber-400 underline decoration-amber-500/40 underline-offset-4">без лишнего шума</span>
+          </h1>
+          <p class="text-sm sm:text-lg text-stone-300/90 leading-relaxed max-w-xl">
+            Печатаем в Word/PDF или пишем от руки в тетради с передачей только в руки. Делаем под твою группу и препода, быстро и по-свойски.
+          </p>
+          <div class="grid grid-cols-1 min-[400px]:grid-cols-2 sm:flex sm:flex-wrap gap-3 pt-1">
+            <button type="button" onclick="navigateTo('calculator')"
+              class="w-full sm:w-auto bg-amber-500 hover:bg-amber-400 active:scale-[0.99] text-stone-950 font-bold px-6 py-3.5 rounded-xl transition shadow-lg shadow-black/50 text-sm sm:text-base">
+              Прикинуть цену
+            </button>
+            <button type="button" onclick="navigateTo('order')"
+              class="w-full sm:w-auto grunge-card hover:border-amber-400/50 active:scale-[0.99] text-stone-100 font-semibold px-6 py-3.5 rounded-xl transition text-sm sm:text-base">
+              Скинуть заказ
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 min-w-0">
+          <div class="grunge-card rounded-2xl p-5 sm:p-8 space-y-4 sm:space-y-5 overflow-hidden">
+            <div class="flex items-center justify-between gap-2 border-b border-amber-200/10 pb-3.5 sm:pb-4">
+              <div class="min-w-0">
+                <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-stone-400">Прайс У Большого</p>
+                <h2 class="font-display text-base sm:text-lg font-bold text-stone-100 mt-0.5 truncate">Ценник за работу</h2>
+              </div>
+              <span class="px-2.5 sm:px-3 py-1 rounded-md bg-amber-500/15 border border-amber-400/30 text-amber-300 text-[11px] sm:text-xs font-bold whitespace-nowrap flex-shrink-0">СБП • Т-Банк</span>
+            </div>
+
+            <div class="space-y-2.5 sm:space-y-3">
+              <div class="p-3.5 sm:p-4 rounded-xl bg-black/45 border border-amber-200/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <p class="font-bold text-stone-100 text-sm sm:text-base">Печатный формат</p>
+                  <p class="text-xs text-stone-400 mt-0.5">Файл Word / PDF</p>
+                </div>
+                <span class="text-lg sm:text-xl font-extrabold text-amber-400 whitespace-nowrap flex-shrink-0">от 40 ₽</span>
+              </div>
+
+              <div class="p-3.5 sm:p-4 rounded-xl bg-black/45 border border-amber-200/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <p class="font-bold text-stone-100 text-sm sm:text-base">Письменный формат</p>
+                  <p class="text-xs text-stone-400 mt-0.5">От руки в тетради, только в руки</p>
+                </div>
+                <span class="text-lg sm:text-xl font-extrabold text-emerald-400 whitespace-nowrap flex-shrink-0">от 70 ₽</span>
+              </div>
+            </div>
+
+            <button type="button" onclick="navigateTo('services')"
+              class="w-full py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-amber-200/15 text-stone-100 font-semibold text-sm transition">
+              Посмотреть услуги →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-services" class="page-view hidden py-7 sm:py-16 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
+          <h1 class="font-display text-2xl sm:text-4xl font-bold text-stone-100">Что делаем У Большого</h1>
+          <p class="text-sm sm:text-base text-stone-400 mt-2">Только практические работы и конспекты — без лишних заморочек</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-5 sm:gap-6">
+          <div class="grunge-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between overflow-hidden min-w-0">
+            <div>
+              <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-amber-500/20 border border-amber-400/30 text-amber-300 flex items-center justify-center font-display font-bold text-base sm:text-lg mb-4 sm:mb-5">
+                01
+              </div>
+              <h2 class="font-display text-lg sm:text-xl font-bold text-stone-100">Практическая работа</h2>
+              <p class="text-stone-300/85 text-sm mt-2 leading-relaxed">
+                Задания, таблицы, ответы на вопросы и выводы по методичке или фото из чата группы.
+              </p>
+              <ul class="mt-4 sm:mt-5 space-y-2 text-sm text-stone-200">
+                <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">›</span><span>Печатно (Word / PDF) — <strong class="text-amber-300">от 40 ₽</strong></span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">›</span><span>Письменно (от руки, только в руки) — <strong class="text-emerald-300">от 70 ₽</strong></span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">›</span><span>Сразу впишем ФИО, группу и препода</span></li>
+              </ul>
+            </div>
+            <button type="button" onclick="selectServiceAndGoCalc('Практическая работа')"
+              class="mt-6 sm:mt-7 w-full py-3.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-sm transition">
+              Рассчитать практическую
+            </button>
+          </div>
+
+          <div class="grunge-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between overflow-hidden min-w-0">
+            <div>
+              <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 flex items-center justify-center font-display font-bold text-base sm:text-lg mb-4 sm:mb-5">
+                02
+              </div>
+              <h2 class="font-display text-lg sm:text-xl font-bold text-stone-100">Конспект</h2>
+              <p class="text-stone-300/85 text-sm mt-2 leading-relaxed">
+                Конспект по теме или материалам пары — в печатном файле или от руки разборчивым почерком.
+              </p>
+              <ul class="mt-4 sm:mt-5 space-y-2 text-sm text-stone-200">
+                <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">›</span><span>Печатно (Word / PDF) — <strong class="text-amber-300">от 40 ₽</strong></span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">›</span><span>Письменно (от руки, только в руки) — <strong class="text-emerald-300">от 70 ₽</strong></span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">›</span><span>Читаемые страницы без пропусков</span></li>
+              </ul>
+            </div>
+            <button type="button" onclick="selectServiceAndGoCalc('Конспект')"
+              class="mt-6 sm:mt-7 w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-bold text-sm transition">
+              Рассчитать конспект
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-calculator" class="page-view hidden py-7 sm:py-16 px-4 sm:px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-7 sm:mb-10">
+          <h1 class="font-display text-2xl sm:text-4xl font-bold text-stone-100">Калькулятор стоимости</h1>
+          <p class="text-sm sm:text-base text-stone-400 mt-1.5 sm:mt-2">Выбирай работу, формат и когда сдавать</p>
+        </div>
+
+        <div class="grunge-card rounded-2xl p-4 sm:p-8 grid md:grid-cols-12 gap-6 sm:gap-8 items-center overflow-hidden">
+          <div class="md:col-span-7 min-w-0 space-y-5 sm:space-y-6">
+            <div class="min-w-0">
+              <label class="block text-sm font-bold text-stone-200 mb-2">1. Что нужно сделать</label>
+              <div class="grid grid-cols-1 min-[360px]:grid-cols-2 gap-2.5 sm:gap-3">
+                <button type="button" id="calcTypePractice" onclick="setCalcType('Практическая работа')"
+                  class="min-w-0 w-full py-3 px-3 sm:px-4 rounded-xl border-2 border-amber-400 bg-amber-500/20 text-amber-200 font-semibold text-xs sm:text-sm transition break-words text-center">
+                  Практическая работа
+                </button>
+                <button type="button" id="calcTypeConspect" onclick="setCalcType('Конспект')"
+                  class="min-w-0 w-full py-3 px-3 sm:px-4 rounded-xl border border-amber-200/15 bg-black/45 text-stone-300 font-semibold text-xs sm:text-sm hover:border-amber-200/30 transition break-words text-center">
+                  Конспект
+                </button>
+              </div>
+            </div>
+
+            <div class="min-w-0">
+              <label class="block text-sm font-bold text-stone-200 mb-2">2. Формат</label>
+              <div class="grid grid-cols-1 min-[360px]:grid-cols-2 gap-2.5 sm:gap-3">
+                <button type="button" id="calcFormatPrint" onclick="setCalcFormat('Печатно')"
+                  class="min-w-0 w-full py-3 px-3.5 sm:px-4 rounded-xl border-2 border-amber-400 bg-amber-500/20 text-amber-200 font-semibold text-xs sm:text-sm transition text-left">
+                  <div>Печатно</div>
+                  <div class="text-[11px] sm:text-xs font-normal opacity-80">Word / PDF — 40 ₽</div>
+                </button>
+                <button type="button" id="calcFormatHand" onclick="setCalcFormat('Письменно')"
+                  class="min-w-0 w-full py-3 px-3.5 sm:px-4 rounded-xl border border-amber-200/15 bg-black/45 text-stone-300 font-semibold text-xs sm:text-sm hover:border-amber-200/30 transition text-left">
+                  <div>Письменно</div>
+                  <div class="text-[11px] sm:text-xs font-normal opacity-80">Только в руки — 70 ₽</div>
+                </button>
+              </div>
+            </div>
+
+            <div class="min-w-0">
+              <label for="calcDate" class="block text-sm font-bold text-stone-200 mb-2">3. Дата сдачи</label>
+              <input type="date" id="calcDate" onchange="updateCalculator()"
+                class="w-full min-w-0 px-3.5 sm:px-4 py-3 rounded-xl scuff-input font-medium" />
+              <p id="urgencyHint" class="text-xs text-stone-400 mt-1.5">Обычный срок — без доплаты</p>
+            </div>
+
+            <div class="min-w-0">
+              <label for="calcPromoInput" class="block text-sm font-bold text-stone-200 mb-2">4. Промокод</label>
+              <div class="flex flex-col min-[420px]:flex-row gap-2 min-w-0">
+                <input type="text" id="calcPromoInput" placeholder="Введи промокод"
+                  class="flex-1 min-w-0 w-full px-3.5 sm:px-4 py-2.5 rounded-xl scuff-input uppercase" />
+                <button type="button" onclick="applyPromoFromInput('calcPromoInput')"
+                  class="w-full min-[420px]:w-auto px-4 py-3 min-[420px]:py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 text-xs font-bold transition whitespace-nowrap flex-shrink-0">
+                  Применить
+                </button>
+              </div>
+              <p id="calcPromoStatus" class="text-xs mt-1.5 hidden"></p>
+            </div>
+          </div>
+
+          <div class="md:col-span-5 min-w-0 bg-black/60 border border-amber-200/15 rounded-2xl p-4 sm:p-6 space-y-4 sm:space-y-5">
+            <div class="space-y-2.5 text-xs sm:text-sm">
+              <div class="flex justify-between gap-3 text-stone-400">
+                <span class="flex-shrink-0">Работа:</span>
+                <span id="summaryType" class="font-semibold text-stone-100 text-right break-words">Практическая работа</span>
+              </div>
+              <div class="flex justify-between gap-3 text-stone-400">
+                <span class="flex-shrink-0">Формат:</span>
+                <span id="summaryFormat" class="font-semibold text-stone-100 text-right break-words">Печатно</span>
+              </div>
+              <div class="flex justify-between gap-3 text-stone-400">
+                <span class="flex-shrink-0">Срок сдачи:</span>
+                <span id="summaryDate" class="font-semibold text-stone-100 text-right">—</span>
+              </div>
+              <div id="summaryPromoRow" class="hidden flex justify-between gap-3 text-emerald-400">
+                <span class="flex-shrink-0">Промокод:</span>
+                <span id="summaryPromoTag" class="font-bold text-right break-words">FREE100 (-100%)</span>
+              </div>
+            </div>
+
+            <div class="border-t border-amber-200/15 pt-4 flex items-baseline justify-between gap-2">
+              <span class="text-stone-400 text-sm">Итого:</span>
+              <span id="summaryPrice" class="text-3xl font-extrabold text-amber-400">40 ₽</span>
+            </div>
+
+            <button type="button" onclick="applyCalculatorAndGoOrder()"
+              class="w-full py-3.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-sm transition break-words">
+              Перейти к заказу
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-order" class="page-view hidden py-7 sm:py-16 px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-7 sm:mb-10">
+          <h1 class="font-display text-2xl sm:text-4xl font-bold text-stone-100">Оформление заказа</h1>
+          <p class="text-sm sm:text-base text-stone-400 mt-1.5 sm:mt-2">Выбери тип и формат — заказ сразу улетит У Большого в Telegram</p>
+        </div>
+
+        <form id="orderForm" class="grunge-card rounded-2xl p-4 sm:p-8 space-y-5 sm:space-y-6 overflow-hidden">
+          <input type="hidden" id="workType" value="Практическая работа" />
+          <input type="hidden" id="workFormat" value="Печатно" />
+
+          <div>
+            <label class="block text-sm font-bold text-stone-200 mb-2">1. Что делаем? *</label>
+            <div class="grid sm:grid-cols-2 gap-2.5 sm:gap-3">
+              <button type="button" id="orderTypePractice" onclick="setOrderWorkType('Практическая работа')"
+                class="choice-tile active-amber rounded-xl p-3.5 sm:p-4 text-left flex items-center justify-between gap-2.5 min-w-0">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-base sm:text-lg flex-shrink-0">🛠</span>
+                  <div class="min-w-0">
+                    <div class="font-bold text-stone-100 text-sm truncate">Практическая работа</div>
+                    <div class="text-xs text-stone-400 truncate">Задания, таблицы, выводы</div>
+                  </div>
+                </div>
+                <span id="badgeTypePractice" class="px-2 py-0.5 rounded bg-amber-500 text-stone-950 text-[10px] font-extrabold uppercase tracking-wider flex-shrink-0">ВЫБРАНО</span>
+              </button>
+
+              <button type="button" id="orderTypeConspect" onclick="setOrderWorkType('Конспект')"
+                class="choice-tile rounded-xl p-3.5 sm:p-4 text-left flex items-center justify-between gap-2.5 min-w-0">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-base sm:text-lg flex-shrink-0">📓</span>
+                  <div class="min-w-0">
+                    <div class="font-bold text-stone-100 text-sm truncate">Конспект</div>
+                    <div class="text-xs text-stone-400 truncate">По теме или лекции</div>
+                  </div>
+                </div>
+                <span id="badgeTypeConspect" class="hidden px-2 py-0.5 rounded bg-amber-500 text-stone-950 text-[10px] font-extrabold uppercase tracking-wider flex-shrink-0">ВЫБРАНО</span>
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-bold text-stone-200 mb-2">2. В каком виде сдаём? *</label>
+            <div class="grid sm:grid-cols-2 gap-2.5 sm:gap-3">
+              <button type="button" id="orderFormatPrint" onclick="setOrderWorkFormat('Печатно')"
+                class="choice-tile active-amber rounded-xl p-3.5 sm:p-4 text-left flex items-center justify-between gap-2.5 min-w-0">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-base sm:text-lg flex-shrink-0">🖨</span>
+                  <div class="min-w-0">
+                    <div class="font-bold text-stone-100 text-sm flex items-center gap-2">
+                      <span>Печатно</span>
+                      <span class="text-amber-400 font-extrabold">40 ₽</span>
+                    </div>
+                    <div class="text-xs text-stone-400 truncate">Файл Word / PDF</div>
+                  </div>
+                </div>
+                <span id="badgeFormatPrint" class="px-2 py-0.5 rounded bg-amber-500 text-stone-950 text-[10px] font-extrabold uppercase tracking-wider flex-shrink-0">ВЫБРАНО</span>
+              </button>
+
+              <button type="button" id="orderFormatHand" onclick="setOrderWorkFormat('Письменно')"
+                class="choice-tile rounded-xl p-3.5 sm:p-4 text-left flex items-center justify-between gap-2.5 min-w-0">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-base sm:text-lg flex-shrink-0">✍️</span>
+                  <div class="min-w-0">
+                    <div class="font-bold text-stone-100 text-sm flex items-center gap-2">
+                      <span>Письменно</span>
+                      <span class="text-emerald-400 font-extrabold">70 ₽</span>
+                    </div>
+                    <div class="text-xs text-stone-400 truncate">Передача только в руки</div>
+                  </div>
+                </div>
+                <span id="badgeFormatHand" class="hidden px-2 py-0.5 rounded bg-emerald-500 text-stone-950 text-[10px] font-extrabold uppercase tracking-wider flex-shrink-0">ВЫБРАНО</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
+            <div class="min-w-0">
+              <label for="studentName" class="block text-sm font-semibold text-stone-200 mb-1.5">ФИО студента *</label>
+              <input type="text" id="studentName" required placeholder="Иванов Иван Иванович"
+                class="w-full px-3.5 sm:px-4 py-3 rounded-xl scuff-input" />
+            </div>
+
+            <div class="min-w-0">
+              <label for="studentGroup" class="block text-sm font-semibold text-stone-200 mb-1.5">Группа *</label>
+              <input type="text" id="studentGroup" required placeholder="Например: ТЛ-21"
+                class="w-full px-3.5 sm:px-4 py-3 rounded-xl scuff-input" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
+            <div class="min-w-0">
+              <label for="teacherName" class="block text-sm font-semibold text-stone-200 mb-1.5">ФИО преподавателя *</label>
+              <input type="text" id="teacherName" required placeholder="Петрова Анна Сергеевна"
+                class="w-full px-3.5 sm:px-4 py-3 rounded-xl scuff-input" />
+            </div>
+
+            <div class="min-w-0">
+              <label for="dueDate" class="block text-sm font-semibold text-stone-200 mb-1.5">Дата сдачи *</label>
+              <input type="date" id="dueDate" required onchange="syncFormPaymentAmount()"
+                class="w-full px-3.5 sm:px-4 py-3 rounded-xl scuff-input" />
+            </div>
+          </div>
+
+          <div class="min-w-0">
+            <label for="contact" class="block text-sm font-semibold text-stone-200 mb-1.5">Твой Telegram (@username) или телефон *</label>
+            <input type="text" id="contact" required placeholder="@username или +7 900 000-00-00"
+              class="w-full px-3.5 sm:px-4 py-3 rounded-xl scuff-input" />
+          </div>
+
+          <div class="min-w-0">
+            <label for="details" class="block text-sm font-semibold text-stone-200 mb-1.5">Тема / номер работы / задание *</label>
+            <textarea id="details" rows="3" required placeholder="Напиши тему, номер работы или скинь суть задания..."
+              class="w-full px-3.5 sm:px-4 py-3 rounded-xl scuff-input"></textarea>
+          </div>
+
+          <div class="rounded-xl bg-black/45 border border-amber-400/25 p-4 sm:p-5 space-y-2.5 min-w-0">
+            <label for="orderPromoInput" class="block text-sm font-bold text-amber-300">
+              Промокод на бесплатную работу
+            </label>
+            <div class="flex flex-col min-[420px]:flex-row gap-2 min-w-0">
+              <input type="text" id="orderPromoInput" placeholder="Введи промокод"
+                class="flex-1 min-w-0 w-full px-3.5 sm:px-4 py-2.5 rounded-xl scuff-input uppercase" />
+              <div class="flex gap-2 flex-shrink-0">
+                <button type="button" onclick="applyPromoFromInput('orderPromoInput')"
+                  class="flex-1 min-[420px]:flex-none px-4 py-3 min-[420px]:py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 text-xs font-bold transition whitespace-nowrap">
+                  Применить
+                </button>
+                <button type="button" id="clearPromoBtn" onclick="clearPromoCode()"
+                  class="hidden px-3 py-3 min-[420px]:py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-stone-200 text-xs font-semibold transition whitespace-nowrap">
+                  Сбросить
+                </button>
+              </div>
+            </div>
+            <p id="orderPromoStatus" class="text-xs hidden"></p>
+          </div>
+
+          <div id="freePromoBanner" class="hidden rounded-xl bg-emerald-950/60 border border-emerald-400/40 p-4 sm:p-5 space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-sm font-extrabold text-emerald-300">Промокод активирован — оплата не нужна!</span>
+              <span class="text-xl sm:text-2xl font-extrabold text-emerald-400 whitespace-nowrap">0 ₽</span>
+            </div>
+            <p class="text-xs text-emerald-200/80">
+              Работа оформится бесплатно, заявка уйдёт в Telegram.
+            </p>
+          </div>
+
+          <div id="sbpPaymentBlock" class="rounded-xl bg-black/55 border border-amber-200/20 p-4 sm:p-6 space-y-4 min-w-0">
+            <div class="flex items-center justify-between gap-2 border-b border-amber-200/10 pb-3.5">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-md bg-amber-500 text-stone-950 text-xs font-extrabold">СБП</span>
+                <h2 class="font-display font-bold text-stone-100 text-sm sm:text-base">Перевод по СБП</h2>
+              </div>
+              <div class="text-right">
+                <span class="text-[11px] sm:text-xs text-stone-400 block">К оплате:</span>
+                <span id="formPaymentTotal" class="text-xl sm:text-2xl font-extrabold text-amber-400">40 ₽</span>
+              </div>
+            </div>
+
+            <div class="bg-stone-950/80 rounded-xl p-3.5 sm:p-4 border border-amber-200/10 space-y-3">
+              <div class="flex flex-col min-[420px]:flex-row min-[420px]:items-center justify-between gap-3">
+                <div>
+                  <p class="text-xs text-stone-400">Номер для перевода по СБП:</p>
+                  <p id="sbpPhoneDisplay" class="text-base sm:text-lg font-extrabold text-stone-100 mt-0.5">+7 (996) 591-45-32</p>
+                  <p class="text-xs text-stone-400 mt-0.5">Банк: <strong id="sbpBankDisplay" class="text-amber-300">Т-Банк</strong></p>
+                </div>
+                <button type="button" onclick="copySbpPhone()" id="copyPhoneBtn"
+                  class="w-full min-[420px]:w-auto px-4 py-3 min-[420px]:py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 text-xs font-bold transition text-center flex-shrink-0">
+                  Скопировать номер
+                </button>
+              </div>
+              <p id="formUrgencyNote" class="text-xs text-stone-400">
+                Переведи нужную сумму в банке и поставь галочку ниже.
+              </p>
+            </div>
+
+            <div class="min-w-0">
+              <label for="payerInfo" class="block text-xs font-semibold text-stone-300 mb-1.5">
+                От кого перевод / примечание (необязательно)
+              </label>
+              <input type="text" id="payerInfo" placeholder="Например: Алексей / *4532"
+                class="w-full px-3.5 py-2.5 rounded-xl scuff-input" />
+            </div>
+
+            <label class="flex items-start gap-3 cursor-pointer select-none pt-1">
+              <input type="checkbox" id="paymentConfirmed" required
+                class="mt-0.5 w-5 h-5 rounded border-stone-600 text-amber-500 focus:ring-amber-500 flex-shrink-0" />
+              <span class="text-sm text-stone-200 leading-snug">
+                Перевёл <strong id="checkboxAmountText" class="text-amber-300">40 ₽</strong> по СБП и подтверждаю оплату *
+              </span>
+            </label>
+          </div>
+
+          <div id="errorBox" class="hidden p-4 rounded-xl bg-red-950/70 border border-red-500/40 text-red-200 text-sm"></div>
+
+          <button type="submit" id="submitBtn"
+            class="w-full py-4 px-5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-[0.99] text-stone-950 font-extrabold text-sm sm:text-base transition flex items-center justify-center gap-2">
+            <span>Подтвердить оплату и отправить заказ</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-6 sm:py-8 px-4 border-t border-amber-200/15 bg-[#120e0c] relative z-20">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3.5 sm:gap-4 text-xs text-stone-400 text-center sm:text-left">
+      <div>© 2026 У Большого • Практические и конспекты</div>
+      <div class="flex flex-wrap justify-center gap-4 font-medium text-stone-300">
+        <button type="button" onclick="navigateTo('home')" class="py-1 hover:text-amber-400 transition">Главная</button>
+        <button type="button" onclick="navigateTo('services')" class="py-1 hover:text-amber-400 transition">Услуги</button>
+        <button type="button" onclick="navigateTo('calculator')" class="py-1 hover:text-amber-400 transition">Калькулятор</button>
+        <button type="button" onclick="navigateTo('order')" class="py-1 hover:text-amber-400 transition">Заказ и СБП</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="successModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="grunge-card rounded-2xl max-w-md w-full p-5 sm:p-7 space-y-4">
+      <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-2xl font-bold">
+        ✓
+      </div>
+      <h3 class="font-display text-lg sm:text-xl font-bold text-stone-100">Заявка улетела У Большого!</h3>
+      <p class="text-sm text-stone-300">
+        Заказ уже в Telegram. Скоро отпишемся и возьмём в работу.
+      </p>
+      <div id="modalSummary" class="bg-black/55 rounded-xl p-3.5 sm:p-4 text-xs text-stone-200 space-y-1.5 border border-amber-200/10"></div>
+      <button type="button" onclick="closeModal()"
+        class="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-sm transition">
+        Закрыть
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const TELEGRAM_BOT_TOKEN = '9164486837:AAFYYCK60Oz7QgaVAwWPM_rFcm1iPfz-kz4';
+    const TELEGRAM_CHAT_ID = '5297907680';
+
+    const SBP_PHONE = '+7 (996) 591-45-32';
+    const SBP_BANK = 'Т-Банк';
+    const INFINITE_PROMO_CODE = 'FREE100';
+
+    let promoApplied = false;
+    let lampOn = true;
+    const PAGES = ['home', 'services', 'calculator', 'order'];
+
+    function toggleOldLamp() {
+      lampOn = !lampOn;
+      const bulb = document.getElementById('lampBulbGlass');
+      const spotlight = document.getElementById('roomSpotlight');
+      const filament = document.getElementById('lampFilament');
+      const mobileBtn = document.getElementById('mobileLampBtn');
+      const mobileDot = document.getElementById('mobileLampDot');
+
+      if (lampOn) {
+        bulb.className = 'lamp-glow-active relative -mt-0.5 w-7 h-9 rounded-b-full rounded-t-lg border border-amber-200/60 bg-gradient-to-b from-amber-200/80 via-amber-400/90 to-amber-500/95 shadow-[0_0_24px_rgba(245,158,11,0.9)] flex items-center justify-center transition-all duration-300';
+        spotlight.style.opacity = '1';
+        filament.classList.remove('opacity-20');
+        if (mobileBtn && mobileDot) {
+          mobileBtn.className = 'sm:hidden inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/35 text-amber-300 text-xs font-semibold active:scale-95 transition flex-shrink-0';
+          mobileDot.className = 'w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#f59e0b]';
+        }
+      } else {
+        bulb.className = 'relative -mt-0.5 w-7 h-9 rounded-b-full rounded-t-lg border border-stone-500/40 bg-stone-800/75 shadow-inner flex items-center justify-center transition-all duration-300';
+        spotlight.style.opacity = '0.08';
+        filament.classList.add('opacity-20');
+        if (mobileBtn && mobileDot) {
+          mobileBtn.className = 'sm:hidden inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/5 border border-stone-600/40 text-stone-400 text-xs font-semibold active:scale-95 transition flex-shrink-0';
+          mobileDot.className = 'w-2 h-2 rounded-full bg-stone-500';
+        }
+      }
+    }
+
+    function navigateTo(pageName) {
+      if (!PAGES.includes(pageName)) pageName = 'home';
+
+      PAGES.forEach((p) => {
+        const view = document.getElementById(`page-${p}`);
+        const navBtn = document.getElementById(`nav-${p}`);
+        if (view) view.classList.toggle('hidden', p !== pageName);
+        if (navBtn) {
+          if (p === pageName) {
+            navBtn.className = 'px-1.5 sm:px-3 py-2 rounded-lg bg-amber-500 text-stone-950 transition text-center truncate';
+          } else {
+            navBtn.className = 'px-1.5 sm:px-3 py-2 rounded-lg text-stone-300 hover:bg-white/10 hover:text-white transition text-center truncate';
+          }
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    let calcState = {
+      type: 'Практическая работа',
+      format: 'Печатно',
+      date: '',
+      price: 40
+    };
+
+    function formatDateRu(isoDate) {
+      if (!isoDate) return '—';
+      const [y, m, d] = isoDate.split('-');
+      return `${d}.${m}.${y}`;
+    }
+
+    function getDefaultDate() {
+      const d = new Date();
+      d.setDate(d.getDate() + 2);
+      return d.toISOString().split('T')[0];
+    }
+
+    function setOrderWorkType(type) {
+      document.getElementById('workType').value = type;
+      const btnP = document.getElementById('orderTypePractice');
+      const btnC = document.getElementById('orderTypeConspect');
+      const badgeP = document.getElementById('badgeTypePractice');
+      const badgeC = document.getElementById('badgeTypeConspect');
+
+      if (type === 'Практическая работа') {
+        btnP.classList.add('active-amber');
+        btnC.classList.remove('active-amber');
+        badgeP.classList.remove('hidden');
+        badgeC.classList.add('hidden');
+      } else {
+        btnC.classList.add('active-amber');
+        btnP.classList.remove('active-amber');
+        badgeC.classList.remove('hidden');
+        badgeP.classList.add('hidden');
+      }
+    }
+
+    function setOrderWorkFormat(format) {
+      document.getElementById('workFormat').value = format;
+      const btnPrint = document.getElementById('orderFormatPrint');
+      const btnHand = document.getElementById('orderFormatHand');
+      const badgePrint = document.getElementById('badgeFormatPrint');
+      const badgeHand = document.getElementById('badgeFormatHand');
+
+      if (format === 'Печатно') {
+        btnPrint.classList.add('active-amber');
+        btnHand.classList.remove('active-emerald');
+        badgePrint.classList.remove('hidden');
+        badgeHand.classList.add('hidden');
+      } else {
+        btnHand.classList.add('active-emerald');
+        btnPrint.classList.remove('active-amber');
+        badgeHand.classList.remove('hidden');
+        badgePrint.classList.add('hidden');
+      }
+      syncFormPaymentAmount();
+    }
+
+    function applyPromoFromInput(inputId) {
+      const rawVal = document.getElementById(inputId).value.trim().toUpperCase();
+      const calcStatus = document.getElementById('calcPromoStatus');
+      const orderStatus = document.getElementById('orderPromoStatus');
+
+      if (rawVal === INFINITE_PROMO_CODE) {
+        promoApplied = true;
+        document.getElementById('calcPromoInput').value = INFINITE_PROMO_CODE;
+        document.getElementById('orderPromoInput').value = INFINITE_PROMO_CODE;
+        document.getElementById('clearPromoBtn').classList.remove('hidden');
+
+        calcStatus.textContent = `Промокод ${INFINITE_PROMO_CODE} сработал — 0 ₽ (бесплатно).`;
+        calcStatus.className = 'text-xs text-emerald-400 font-semibold mt-1.5';
+        calcStatus.classList.remove('hidden');
+
+        orderStatus.textContent = `Промокод ${INFINITE_PROMO_CODE} сработал — работа бесплатная.`;
+        orderStatus.className = 'text-xs text-emerald-400 font-semibold';
+        orderStatus.classList.remove('hidden');
+      } else {
+        promoApplied = false;
+        document.getElementById('clearPromoBtn').classList.add('hidden');
+
+        const msg = rawVal ? 'Неверный промокод.' : 'Введи промокод.';
+        calcStatus.textContent = msg;
+        calcStatus.className = 'text-xs text-red-400 font-medium mt-1.5';
+        calcStatus.classList.remove('hidden');
+
+        orderStatus.textContent = msg;
+        orderStatus.className = 'text-xs text-red-400 font-medium';
+        orderStatus.classList.remove('hidden');
+      }
+
+      updateCalculator();
+      syncFormPaymentAmount();
+    }
+
+    function clearPromoCode() {
+      promoApplied = false;
+      document.getElementById('calcPromoInput').value = '';
+      document.getElementById('orderPromoInput').value = '';
+      document.getElementById('clearPromoBtn').classList.add('hidden');
+      document.getElementById('calcPromoStatus').classList.add('hidden');
+      document.getElementById('orderPromoStatus').classList.add('hidden');
+
+      updateCalculator();
+      syncFormPaymentAmount();
+    }
+
+    function setCalcType(type) {
+      calcState.type = type;
+      const btnP = document.getElementById('calcTypePractice');
+      const btnC = document.getElementById('calcTypeConspect');
+
+      if (type === 'Практическая работа') {
+        btnP.className = 'min-w-0 w-full py-3 px-3 sm:px-4 rounded-xl border-2 border-amber-400 bg-amber-500/20 text-amber-200 font-semibold text-xs sm:text-sm transition break-words text-center';
+        btnC.className = 'min-w-0 w-full py-3 px-3 sm:px-4 rounded-xl border border-amber-200/15 bg-black/45 text-stone-300 font-semibold text-xs sm:text-sm hover:border-amber-200/30 transition break-words text-center';
+      } else {
+        btnC.className = 'min-w-0 w-full py-3 px-3 sm:px-4 rounded-xl border-2 border-amber-400 bg-amber-500/20 text-amber-200 font-semibold text-xs sm:text-sm transition break-words text-center';
+        btnP.className = 'min-w-0 w-full py-3 px-3 sm:px-4 rounded-xl border border-amber-200/15 bg-black/45 text-stone-300 font-semibold text-xs sm:text-sm hover:border-amber-200/30 transition break-words text-center';
+      }
+      updateCalculator();
+    }
+
+    function setCalcFormat(format) {
+      calcState.format = format;
+      const btnPrint = document.getElementById('calcFormatPrint');
+      const btnHand = document.getElementById('calcFormatHand');
+
+      if (format === 'Печатно') {
+        btnPrint.className = 'min-w-0 w-full py-3 px-3.5 sm:px-4 rounded-xl border-2 border-amber-400 bg-amber-500/20 text-amber-200 font-semibold text-xs sm:text-sm transition text-left';
+        btnHand.className = 'min-w-0 w-full py-3 px-3.5 sm:px-4 rounded-xl border border-amber-200/15 bg-black/45 text-stone-300 font-semibold text-xs sm:text-sm hover:border-amber-200/30 transition text-left';
+      } else {
+        btnHand.className = 'min-w-0 w-full py-3 px-3.5 sm:px-4 rounded-xl border-2 border-amber-400 bg-amber-500/20 text-amber-200 font-semibold text-xs sm:text-sm transition text-left';
+        btnPrint.className = 'min-w-0 w-full py-3 px-3.5 sm:px-4 rounded-xl border border-amber-200/15 bg-black/45 text-stone-300 font-semibold text-xs sm:text-sm hover:border-amber-200/30 transition text-left';
+      }
+      updateCalculator();
+    }
+
+    function calculatePriceByParams(format, isoDate) {
+      if (promoApplied) return { price: 0, isUrgent: false };
+
+      let base = format === 'Письменно' ? 70 : 40;
+      let isUrgent = false;
+
+      if (isoDate) {
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        const target = new Date(isoDate + 'T00:00:00');
+        const diffDays = Math.round((target - today) / (1000 * 60 * 60 * 24));
+        if (diffDays <= 1) {
+          base += 20;
+          isUrgent = true;
+        }
+      }
+      return { price: base, isUrgent };
+    }
+
+    function updateCalculator() {
+      const dateInput = document.getElementById('calcDate');
+      calcState.date = dateInput.value;
+
+      const { price, isUrgent } = calculatePriceByParams(calcState.format, calcState.date);
+      calcState.price = price;
+
+      document.getElementById('summaryType').textContent = calcState.type;
+      document.getElementById('summaryFormat').textContent = calcState.format;
+      document.getElementById('summaryDate').textContent = formatDateRu(calcState.date);
+      document.getElementById('summaryPrice').textContent = promoApplied ? '0 ₽' : `${price} ₽`;
+
+      const promoRow = document.getElementById('summaryPromoRow');
+      if (promoApplied) {
+        promoRow.classList.remove('hidden');
+        document.getElementById('summaryPromoTag').textContent = `${INFINITE_PROMO_CODE} (0 ₽)`;
+      } else {
+        promoRow.classList.add('hidden');
+      }
+
+      const hint = document.getElementById('urgencyHint');
+      if (promoApplied) {
+        hint.textContent = 'По промокоду бесплатно на любую дату';
+        hint.className = 'text-xs text-emerald-400 font-medium mt-1.5';
+      } else if (isUrgent) {
+        hint.textContent = 'Срочно (сегодня/завтра): +20 ₽';
+        hint.className = 'text-xs text-amber-400 font-medium mt-1.5';
+      } else {
+        hint.textContent = 'Обычный срок — без доплаты';
+        hint.className = 'text-xs text-stone-400 mt-1.5';
+      }
+    }
+
+    function syncFormPaymentAmount() {
+      const format = document.getElementById('workFormat').value;
+      const dueDate = document.getElementById('dueDate').value;
+      const { price, isUrgent } = calculatePriceByParams(format, dueDate);
+
+      const sbpBlock = document.getElementById('sbpPaymentBlock');
+      const freeBanner = document.getElementById('freePromoBanner');
+      const payCheckbox = document.getElementById('paymentConfirmed');
+      const submitBtn = document.getElementById('submitBtn');
+
+      if (promoApplied) {
+        sbpBlock.classList.add('hidden');
+        freeBanner.classList.remove('hidden');
+        payCheckbox.required = false;
+        submitBtn.innerHTML = '<span>Отправить бесплатный заказ</span>';
+      } else {
+        sbpBlock.classList.remove('hidden');
+        freeBanner.classList.add('hidden');
+        payCheckbox.required = true;
+        submitBtn.innerHTML = '<span>Подтвердить оплату и отправить заказ</span>';
+
+        document.getElementById('formPaymentTotal').textContent = `${price} ₽`;
+        document.getElementById('checkboxAmountText').textContent = `${price} ₽`;
+
+        const note = document.getElementById('formUrgencyNote');
+        if (isUrgent) {
+          note.textContent = `В сумму ${price} ₽ включена доплата +20 ₽ за срочность.`;
+          note.className = 'text-xs text-amber-400 font-medium';
+        } else {
+          note.textContent = 'Переведи нужную сумму в банке и поставь галочку ниже.';
+          note.className = 'text-xs text-stone-400';
+        }
+      }
+    }
+
+    function selectServiceAndGoCalc(type) {
+      setCalcType(type);
+      navigateTo('calculator');
+    }
+
+    function applyCalculatorAndGoOrder() {
+      setOrderWorkType(calcState.type);
+      setOrderWorkFormat(calcState.format);
+      if (calcState.date) {
+        document.getElementById('dueDate').value = calcState.date;
+      }
+      syncFormPaymentAmount();
+      navigateTo('order');
+    }
+
+    function copySbpPhone() {
+      const cleanPhone = SBP_PHONE.replace(/[^\d+]/g, '');
+      navigator.clipboard.writeText(cleanPhone).then(() => {
+        const btn = document.getElementById('copyPhoneBtn');
+        btn.textContent = 'Скопировано!';
+        setTimeout(() => {
+          btn.textContent = 'Скопировать номер';
+        }, 2000);
+      });
+    }
+
+    document.getElementById('orderForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const submitBtn = document.getElementById('submitBtn');
+      const errorBox = document.getElementById('errorBox');
+      errorBox.classList.add('hidden');
+
+      const workType = document.getElementById('workType').value;
+      const workFormat = document.getElementById('workFormat').value;
+      const studentName = document.getElementById('studentName').value.trim();
+      const studentGroup = document.getElementById('studentGroup').value.trim();
+      const teacherName = document.getElementById('teacherName').value.trim();
+      const dueDate = document.getElementById('dueDate').value;
+      const contact = document.getElementById('contact').value.trim();
+      const details = document.getElementById('details').value.trim();
+      const payerInfo = document.getElementById('payerInfo').value.trim();
+
+      const { price } = calculatePriceByParams(workFormat, dueDate);
+      const deliveryNote = workFormat === 'Письменно' ? ' (только в руки)' : '';
+
+      const messageText = [
+        promoApplied
+          ? `🎁 <b>Новый БЕСПЛАТНЫЙ заказ «У Большого» по промокоду (${INFINITE_PROMO_CODE})</b>`
+          : `🔥 <b>Новый заказ «У Большого»</b>`,
+        ``,
+        `📄 <b>Тип работы:</b> ${workType}`,
+        `✍️ <b>Формат:</b> ${workFormat}${deliveryNote}`,
+        promoApplied
+          ? `🎟 <b>Промокод:</b> ${INFINITE_PROMO_CODE} (БЕСПЛАТНО / 0 ₽)`
+          : `💰 <b>Сумма к оплате:</b> ${price} ₽`,
+        !promoApplied
+          ? `✅ <b>Статус оплаты:</b> Подтвердил перевод по СБП (${SBP_BANK})`
+          : null,
+        (!promoApplied && payerInfo) ? `💳 <b>Отправитель / примечание:</b> ${payerInfo}` : null,
+        `📅 <b>Дата сдачи:</b> ${formatDateRu(dueDate)}`,
+        ``,
+        `👤 <b>Студент:</b> ${studentName}`,
+        `🎓 <b>Группа:</b> ${studentGroup}`,
+        `👨‍🏫 <b>Преподаватель:</b> ${teacherName}`,
+        `📱 <b>Контакт:</b> ${contact}`,
+        ``,
+        `📝 <b>Задание / тема:</b>\n${details}`
+      ].filter(Boolean).join('\n');
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Отправка...</span>';
+
+      try {
+        const response = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            chat_id: TELEGRAM_CHAT_ID,
+            text: messageText,
+            parse_mode: 'HTML'
+          })
+        });
+
+        const data = await response.json();
+        if (!data.ok) throw new Error(data.description || 'Ошибка отправки в Telegram');
+
+        document.getElementById('modalSummary').innerHTML = `
+          <div><strong>Работа:</strong> ${workType} (${workFormat}${deliveryNote})</div>
+          <div><strong>Студент:</strong> ${studentName} (гр. ${studentGroup})</div>
+          <div><strong>Преподаватель:</strong> ${teacherName}</div>
+          <div><strong>Срок сдачи:</strong> ${formatDateRu(dueDate)}</div>
+          <div><strong>Итог:</strong> ${promoApplied ? `0 ₽ (промокод ${INFINITE_PROMO_CODE})` : `${price} ₽ (СБП • ${SBP_BANK})`}</div>
+        `;
+        const modal = document.getElementById('successModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+
+        e.target.reset();
+        setOrderWorkType('Практическая работа');
+        setOrderWorkFormat('Печатно');
+        document.getElementById('dueDate').value = getDefaultDate();
+        if (promoApplied) {
+          document.getElementById('orderPromoInput').value = INFINITE_PROMO_CODE;
+        }
+        syncFormPaymentAmount();
+      } catch (err) {
+        errorBox.textContent = `Ошибка отправки: ${err.message}. Проверь, что бот запущен (/start).`;
+        errorBox.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        syncFormPaymentAmount();
+      }
+    });
+
+    function closeModal() {
+      const modal = document.getElementById('successModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('sbpPhoneDisplay').textContent = SBP_PHONE;
+      document.getElementById('sbpBankDisplay').textContent = SBP_BANK;
+
+      const defDate = getDefaultDate();
+      const today = new Date().toISOString().split('T')[0];
+
+      const calcDateEl = document.getElementById('calcDate');
+      const dueDateEl = document.getElementById('dueDate');
+
+      calcDateEl.min = today;
+      dueDateEl.min = today;
+      calcDateEl.value = defDate;
+      dueDateEl.value = defDate;
+
+      setOrderWorkType('Практическая работа');
+      setOrderWorkFormat('Печатно');
+      updateCalculator();
+      syncFormPaymentAmount();
+      navigateTo('home');
+    });
+  </script>
+</body>
+</html>
